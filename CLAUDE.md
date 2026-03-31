@@ -79,3 +79,15 @@ Required: `OPENSEARCH_HOST`, `OPENSEARCH_USER`, `OPENSEARCH_PASS`, `OPENAI_API_K
 ## Ralph Autonomous Agent
 
 The `scripts/ralph/` workflow drives PRD-based iterative development: reads a `prd.json`, picks the highest-priority failing user story, implements it, runs quality checks, commits, and updates progress. See `scripts/ralph/CLAUDE.md` for the full protocol.
+
+Before running Ralph, start the LangGraph agent in a separate shell:
+
+```bash
+cd agent && uv run langgraph dev --no-browser
+```
+
+Then run Ralph:
+
+```bash
+./scripts/ralph/ralph.sh --tool claude
+```
