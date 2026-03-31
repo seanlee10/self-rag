@@ -1,0 +1,46 @@
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+
+# mypy
+.mypy_cache/
+
+# ruff
+.ruff_cache/
+
+# pytest
+.pytest_cache/
+
+# Node
+node_modules/
+
+# Next.js
+.next/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# LangGraph
+.langgraph_api
+.langgraph-cache/
+
+# Smoke test results
+scripts/smoke_test_results.json
+
+# Datasets (pulled from HuggingFace)
+*.csv
+
+# Claude Code local settings
+.claude/
