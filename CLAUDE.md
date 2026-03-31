@@ -80,14 +80,16 @@ Required: `OPENSEARCH_HOST`, `OPENSEARCH_USER`, `OPENSEARCH_PASS`, `OPENAI_API_K
 
 The `scripts/ralph/` workflow drives PRD-based iterative development: reads a `prd.json`, picks the highest-priority failing user story, implements it, runs quality checks, commits, and updates progress. See `scripts/ralph/CLAUDE.md` for the full protocol.
 
-Before running Ralph, start the LangGraph agent in a separate shell:
+When asked to "run ralph", start both processes in background shells:
 
+1. Start the LangGraph agent in a background shell:
 ```bash
 cd agent && uv run langgraph dev --no-browser
 ```
 
-Then run Ralph:
-
+2. Then start Ralph in a separate background shell:
 ```bash
 ./scripts/ralph/ralph.sh --tool claude
 ```
+
+Both should run in the background so the user can continue working. Check progress via `scripts/ralph/progress.txt`.
